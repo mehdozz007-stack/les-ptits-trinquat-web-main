@@ -267,7 +267,7 @@ export function HeroSection() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.3 }}
-              className="mb-6 text-4xl sm:text-4xl md:text-5xl lg:text-[4rem] font-extrabold leading-tight tracking-tight"
+              className="mb-6 text-5xl sm:text-5xl md:text-6xl lg:text-[4rem] font-extrabold leading-tight tracking-tight"
             >
               <span className="text-gradient">Tous unis</span>
               <br />
