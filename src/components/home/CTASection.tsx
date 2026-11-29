@@ -41,10 +41,10 @@ export function CTASection() {
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="mx-auto max-w-3xl text-center"
+            className="mx-auto max-w-4xl text-center"
           >
             <UserCheck className="mx-auto mb-6 h-16 w-16 text-primary-foreground/80" />
-            <h2 className="mb-4 text-3xl font-extrabold text-primary-foreground sm:text-4xl">
+            <h2 className="mb-4 text-4xl font-extrabold text-primary-foreground sm:text-4xl">
               Rejoignez l'aventure !
             </h2>
 
