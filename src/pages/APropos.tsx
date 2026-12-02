@@ -188,9 +188,8 @@ const APropos = () => {
                   et l'épanouissement des enfants au sein du groupe scolaire <strong className="font-bold text-foreground">Anne FRANK - Charles DICKENS</strong> à Montpellier.
                 </p>
                 <p>
-                  Notre mission est triple : <strong>accompagner</strong> les familles dans leur relation avec l'école,
-                  <strong>enrichir</strong> la vie scolaire par des activités et événements, et <strong>financer</strong>
-                  les activités dédiées à nos enfants grâce à nos actions.
+                  Notre mission est triple : <strong>accompagner</strong> les familles dans leur relation avec l'école, <strong>enrichir</strong> la vie scolaire par des activités et événements,
+                  et <strong>financer</strong> les activités dédiées à nos enfants grâce à nos actions.
                 </p>
                 <p>
                   Nous travaillons en étroite collaboration avec l'équipe pédagogique pour créer un environnement éducatif stimulant et bienveillant.
