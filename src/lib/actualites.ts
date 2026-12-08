@@ -24,6 +24,7 @@
 
 // Importer les images
 import tomola from '@/assets/tomola.jpg';
+import manteaux from '@/assets/manteaux.jpeg';
 import venteNoel from '@/assets/venteNoel.jpeg';
 import collecte from '@/assets/invitation-collecte-solidaire.jpeg';
 import maman from '@/assets/Retour-maman.jpg';
@@ -217,6 +218,20 @@ export const actualitesData: Actualite[] = [
         color: "primary",
         status: "upcoming",
         link: collecte,
+        directLink: true,
+    },
+    {
+        id: "act-0009",
+        title: "Manteaux à retrouver",
+        description: "Venez récupérer les manteaux oubliés dans l'école avant la fin de l'année scolaire.",
+        type: "information",
+        startDate: "2026-12-14",
+        endDate: "2026-12-18",
+        time: "8h15 16h15 17h15",
+        location: "Salle polyvalente de l'école",
+        color: "violet",
+        status: "upcoming",
+        link: manteaux,
         directLink: true,
     },
     {
