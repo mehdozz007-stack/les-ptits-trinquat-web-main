@@ -230,7 +230,7 @@ export const actualitesData: Actualite[] = [
         time: "8h15 16h15 17h15",
         location: "Salle polyvalente de l'école",
         color: "violet",
-        status: "upcoming",
+        status: "past",
         link: manteaux,
         directLink: true,
     },
