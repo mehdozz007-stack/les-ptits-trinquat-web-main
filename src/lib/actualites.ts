@@ -216,7 +216,7 @@ export const actualitesData: Actualite[] = [
         time: "",
         location: "Auprès des profs",
         color: "primary",
-        status: "upcoming",
+        status: "past",
         link: collecte,
         directLink: true,
     },
@@ -244,7 +244,7 @@ export const actualitesData: Actualite[] = [
         time: "16h30-18h30",
         location: "Parvis de l'école",
         color: "rose",
-        status: "upcoming",
+        status: "past",
         affiche: venteNoel,
     },
     {

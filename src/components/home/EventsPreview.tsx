@@ -23,7 +23,7 @@ const FloatingBubble = ({ delay, duration, size }: { delay: number; duration: nu
 );
 
 const upcomingEvents = [
-  {
+  /*{
     id: "act-0008",
     title: "Vente de Noël",
     description: "Vente de gateaux de Noël pour soutenir les projets de l'association et partager un moment convivial en famille.",
@@ -33,11 +33,11 @@ const upcomingEvents = [
     time: "16h30-18h30",
     location: "Parvis de l'école",
     color: "rose",
-    status: "upcoming",
+    status: "past",
     affiche: venteNoel,
     url: "/actualites/act-0008",
   },
-  /*{
+  {
     id: 2,
     title: "La crèpe party de l'école - Participez à notre traditionnelle vente de crêpes !",
     date: "20 Février 2026",
